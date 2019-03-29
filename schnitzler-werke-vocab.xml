@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:dc="http://purl.org/dc/terms/" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"><skos:ConceptScheme rdf:about="http://vocabs.acdh.oeaw.ac.at/schnitzler-werke"><dc:title xml:lang="de">Arthur Schnitzler: Werke – Taxonomie</dc:title><dc:creator>Ingo Börner</dc:creator><dc:creator>Isabella Schwentner</dc:creator><dc:publisher>ACDH – Austrian Centre for Digital Humanities</dc:publisher><dc:language>German</dc:language><dc:subject xml:lang="de">Editionswissenschaft</dc:subject><rdfs:seeAlso rdf:resource="https://schnitzler-werke.acdh.oeaw.ac.at"/></skos:ConceptScheme>
+
+
+<skos:Concept rdf:about="http://vocabs.acdh.oeaw.ac.at/schnitzler-werke#K001"><skos:prefLabel xml:lang="de">Ersetzung</skos:prefLabel><skos:definition xml:lang="de">Schreibvorgang, durch den ein Segment durch ein anderes ersetzt wird.</skos:definition></skos:Concept>
+
+
+
+<skos:Concept rdf:about="http://vocabs.acdh.oeaw.ac.at/schnitzler-werke#K002"><skos:prefLabel xml:lang="de">Tilgung</skos:prefLabel><skos:definition xml:lang="de">im allgemeinen durch einen Durchstreichungsstrich gekennzeichneter Vorgang; es gibt aber auch Tilgungen ohne Streichung; z.B. kann bei zwei aufeinanderfolgenden Abschnitten der zweite den ersten tilgen, ohne dass der erste durchgestrichen ist.</skos:definition></skos:Concept>
+
+
+
+<skos:Concept rdf:about="http://vocabs.acdh.oeaw.ac.at/schnitzler-werke#K003"><skos:prefLabel xml:lang="de">Streichung</skos:prefLabel><skos:definition xml:lang="de">Tilgung eines geschriebenen Segments, entweder um es durch ein anderes Segment zu ersetzen (Ersetzung) oder um es definit zu tilgen (Tilgung)</skos:definition></skos:Concept>
+
+
+
+<skos:Concept rdf:about="http://vocabs.acdh.oeaw.ac.at/schnitzler-werke#K004"><skos:prefLabel xml:lang="de">Erweiterung</skos:prefLabel><skos:definition xml:lang="de">semantische und syntaktische Bereicherung durch Einfügen ergänzender Wörter, Syntagmen oder Sätze; Beispiel: "seine Hand" wird erwitert zu "seine weiße Hand".</skos:definition></skos:Concept>
+
+
+
+<skos:Concept rdf:about="http://vocabs.acdh.oeaw.ac.at/schnitzler-werke#K005"><skos:prefLabel xml:lang="de">Umstellung</skos:prefLabel><skos:definition xml:lang="de">Vorgang, bei dem der Platz einer bereits geschriebenen Textstelle verändert wird, z.B. wenn eine bestimmte Episode an eine andere Stelle des Romantextes verschoben wird.</skos:definition></skos:Concept>
+
+
+
+<skos:Concept rdf:about="http://vocabs.acdh.oeaw.ac.at/schnitzler-werke#K006"><skos:prefLabel xml:lang="de">Permutation</skos:prefLabel><skos:definition xml:lang="de">Vorgang, bei dem die Reihenfolge von zwei Schreibelementen (Wörter, Sätze, Abschnitte oder ganze Kapitel) vertauscht wird -&gt; Umstellung.</skos:definition></skos:Concept>
+
+
+
+<skos:Concept rdf:about="http://vocabs.acdh.oeaw.ac.at/schnitzler-werke#K007"><skos:prefLabel xml:lang="de">Korrektur</skos:prefLabel><skos:definition xml:lang="de">Um-Schreibung, die sprachliche Fehler (Grammatik, Syntax, Orthographie) und Schreibfehler (Lapsus) beseitigt oder das Ergebnis einer freien Variante an die anderen syntaktischen Elemente weitergibt -&gt; gebundene Variante</skos:definition></skos:Concept>
+
+
+
+<skos:Concept rdf:about="http://vocabs.acdh.oeaw.ac.at/schnitzler-werke#K008"><skos:prefLabel xml:lang="de">Sofortkorrektur</skos:prefLabel><skos:definition xml:lang="de">Eingriff, durch den z.B. ein Wort sofort gestrichen und rechts daneben durch ddas entsprechende neue Wort ersetzt wird -&gt; Schreibvariante</skos:definition></skos:Concept>
+
+
+
+<skos:Concept rdf:about="http://vocabs.acdh.oeaw.ac.at/schnitzler-werke#K009"><skos:prefLabel xml:lang="de">Spätkorrektur</skos:prefLabel><skos:definition xml:lang="de">Eingriff, durch den z.B. ein Wort anlässlich eines kritischen Überlesens gestrichen und ersetzt wird; im Unterschied zu der Sofortkorrektur lässt sich im Fall der Spätvariante nicht klären, zu welchem Zeitpunkt sie erfolgt; "spät" heißt hier nur "nicht sofort" -&gt; Lesevariante.</skos:definition></skos:Concept>
+
+
+
+<skos:Concept rdf:about="http://vocabs.acdh.oeaw.ac.at/schnitzler-werke#K010"><skos:prefLabel xml:lang="de">Überschreibung</skos:prefLabel><skos:definition xml:lang="de">Typ der Ersetzung, wobei die ursprüngliche Einheit nicht durch Darüber- oder Darunterschreiben ersetzt wird, sondern indem man die neue Einheit direkt auf die ursprüngliche schreibt; vor allem üblich bei kurzen Wörtern oder grammatikalischen Korrekturen.</skos:definition></skos:Concept>
+
+
+
+<skos:Concept rdf:about="http://vocabs.acdh.oeaw.ac.at/schnitzler-werke#K011"><skos:prefLabel xml:lang="de">Metaschriftlich</skos:prefLabel><skos:definition xml:lang="de">charakterisiert jedes geschriebene Zeichen, dessen Inhalt sich auf den Schreibakt selbst, die Bedingungen der Textherstellung und die Arbeit des schriftlichen Formulierens bezieht.</skos:definition></skos:Concept>
+
+
+
+<skos:Concept rdf:about="http://vocabs.acdh.oeaw.ac.at/schnitzler-werke#K012"><skos:prefLabel xml:lang="de">Reinschrift</skos:prefLabel><skos:definition xml:lang="de">handschriftliches Stadium eines Textes, das grundsätzlich keine Streichungen mehr enthält und grundsätzlich die letzte Phase der Textgenese darstellt; vom Autor selbst oder einem Sekretär angefertigt.</skos:definition></skos:Concept>
+
+
+
+<skos:Concept rdf:about="http://vocabs.acdh.oeaw.ac.at/schnitzler-werke#K013"><skos:prefLabel xml:lang="de">Entwurf</skos:prefLabel><skos:definition xml:lang="de">frühe, grobe, aber schon strukturierte Form des entstehenden Werkes; verwandte textgenetische Stadien:Plan, Skizze, Szenario.</skos:definition></skos:Concept>
+
+
+
+<skos:Concept rdf:about="http://vocabs.acdh.oeaw.ac.at/schnitzler-werke#K014"><skos:prefLabel xml:lang="de">Skizze</skos:prefLabel><skos:definition xml:lang="de">erste schriftliche Form eines Schreibprojektes; fließender Übergang zum Entwurf, der jedoch schon eine Gesamtstruktur aufweist.</skos:definition></skos:Concept>
+
+
+
+<skos:Concept rdf:about="http://vocabs.acdh.oeaw.ac.at/schnitzler-werke#K015"><skos:prefLabel xml:lang="de">Szenario</skos:prefLabel><skos:definition xml:lang="de">: eine Art Skript, worin der Autor die groben Linien festhält, die dem Schreibprojekt zugrunde gelegt werden; das Szenario hat mit den Didaskalilen des Theaterstils den Nomaninalstil und die rudimentäre Syntax mit Verb im Präsens gemein. Beispiel: Machärus, Zwingburg, Stadt - Landschrift. - Morgen, es wird Tage, Nebel, König Antipas auf seiner Terrasse (Flaubert).</skos:definition></skos:Concept>
+
+
+
+<skos:Concept rdf:about="http://vocabs.acdh.oeaw.ac.at/schnitzler-werke#K016"><skos:prefLabel xml:lang="de">Einfügungszeichen</skos:prefLabel><skos:definition xml:lang="de">metaschriftliches Zeichen, das die Stelle kennzeichnet, an der nachträglich eine sprachliche Einheit eingefügt wird.</skos:definition></skos:Concept>
+
+
+
+<skos:Concept rdf:about="http://vocabs.acdh.oeaw.ac.at/schnitzler-werke#K017"><skos:prefLabel xml:lang="de">Schreibspur</skos:prefLabel><skos:definition xml:lang="de">jede Art schriftlicher Zeichen, die auf dem Schriftträger Spuren hinterlassen.</skos:definition></skos:Concept>
+
+
+
+<skos:Concept rdf:about="http://vocabs.acdh.oeaw.ac.at/schnitzler-werke#K018"><skos:prefLabel xml:lang="de">Segment</skos:prefLabel><skos:definition xml:lang="de">sprachliche Einheit unterschiedlicher Länge: Wort, Wortgruppe, Satz, Abschnitt, Kapitel</skos:definition></skos:Concept>
+
+
+
+<skos:Concept rdf:about="http://vocabs.acdh.oeaw.ac.at/schnitzler-werke#K019"><skos:prefLabel xml:lang="de">Überarbeitung</skos:prefLabel><skos:definition xml:lang="de">Umschreibung, Umformulierung; setzt ein schon relativ ausgearbeitetes Stadium der Textentstehung voraus.</skos:definition></skos:Concept>
+
+
+
+<skos:Concept rdf:about="http://vocabs.acdh.oeaw.ac.at/schnitzler-werke#K020"><skos:prefLabel xml:lang="de">Freie Variante</skos:prefLabel><skos:definition xml:lang="de">Umformulierung, die nicht von grammatikalischen (morphologischen, syntaktischen oder orthographischen) Regeln abhängt.</skos:definition></skos:Concept>
+
+
+
+<skos:Concept rdf:about="http://vocabs.acdh.oeaw.ac.at/schnitzler-werke#K021"><skos:prefLabel xml:lang="de">Gebundene Variante</skos:prefLabel><skos:definition xml:lang="de">Umformulierung, die an grammatikalsche Gesetzmäßigkeiten der Sprache gebunden ist (Korrektur) oder das Ergebnis einer freien Variante auf den Rest des Satzes überträgt</skos:definition></skos:Concept>
+
+
+
+<skos:Concept rdf:about="http://vocabs.acdh.oeaw.ac.at/schnitzler-werke#K022"><skos:prefLabel xml:lang="de">Unentschiedene Variante</skos:prefLabel><skos:definition xml:lang="de">mehrere nebeneinander bestehende Lösungen, von denen keine gestrichen ist.</skos:definition></skos:Concept>
+
+
+
+<skos:Concept rdf:about="http://vocabs.acdh.oeaw.ac.at/schnitzler-werke#K023"><skos:prefLabel xml:lang="de">Blatt</skos:prefLabel><skos:definition xml:lang="de">gängige Bezeichnung für Schriftträger aus Papier; ein Blatt kann von sehr unterschiedlichem Format sein; es besitzt zwei Seiten, die Vorder- und die Rückseite (auch als rector und verso bezeichnet); [...]</skos:definition></skos:Concept>
+
+
+
+<skos:Concept rdf:about="http://vocabs.acdh.oeaw.ac.at/schnitzler-werke#"><skos:prefLabel xml:lang="de"/><skos:definition xml:lang="de"/></skos:Concept>
+
+
+
+<skos:Concept rdf:about="http://vocabs.acdh.oeaw.ac.at/schnitzler-werke#K024"><skos:prefLabel xml:lang="de">Neuformulierung</skos:prefLabel><skos:definition xml:lang="de"/></skos:Concept>
+
+
+
+<skos:Concept rdf:about="http://vocabs.acdh.oeaw.ac.at/schnitzler-werke#K025"><skos:prefLabel xml:lang="de">Verschiebung des Segments</skos:prefLabel><skos:definition xml:lang="de"/></skos:Concept>
+
+
+
+<skos:Concept rdf:about="http://vocabs.acdh.oeaw.ac.at/schnitzler-werke#K026"><skos:prefLabel xml:lang="de">Sichtbare Streichung (lesbarer Text)</skos:prefLabel><skos:definition xml:lang="de"/></skos:Concept>
+
+
+
+<skos:Concept rdf:about="http://vocabs.acdh.oeaw.ac.at/schnitzler-werke#K027"><skos:prefLabel xml:lang="de">Tintenklecks (o. ä.) (unslesbarer Text)</skos:prefLabel><skos:definition xml:lang="de"/></skos:Concept>
+
+
+
+<skos:Concept rdf:about="http://vocabs.acdh.oeaw.ac.at/schnitzler-werke#K028"><skos:prefLabel xml:lang="de">immaterielle Streichung</skos:prefLabel><skos:definition xml:lang="de"/></skos:Concept>
+
+
+
+<skos:Concept rdf:about="http://vocabs.acdh.oeaw.ac.at/schnitzler-werke#K029"><skos:prefLabel xml:lang="de">Plan</skos:prefLabel><skos:definition xml:lang="de">keine eigene Def. bei AG, entspricht vielleicht unserem Konzept K?</skos:definition></skos:Concept>
+
+
+
+<skos:Concept rdf:about="http://vocabs.acdh.oeaw.ac.at/schnitzler-werke#"><skos:prefLabel xml:lang="de"/><skos:definition xml:lang="de"/></skos:Concept>
+
+
+
+<skos:Concept rdf:about="http://vocabs.acdh.oeaw.ac.at/schnitzler-werke#K030"><skos:prefLabel xml:lang="de">Grundformen der Überarbeitung</skos:prefLabel><skos:definition xml:lang="de"/></skos:Concept>
+
+
+
+</rdf:RDF>

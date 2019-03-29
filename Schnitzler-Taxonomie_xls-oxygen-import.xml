@@ -1,0 +1,934 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:dc="http://purl.org/dc/elements/1.1/">
+    <row>
+        <vorläufige-ID>K001</vorläufige-ID>
+        <id></id>
+        <skos:prefLabel_de>Ersetzung</skos:prefLabel_de>
+        <skos:prefLabel_en></skos:prefLabel_en>
+        <skos:prefLabel_fr></skos:prefLabel_fr>
+        <skos:altLabel_de>Substitution</skos:altLabel_de>
+        <skos:note>A -> B</skos:note>
+        <skos:editorialNote>Synonym: Substitution</skos:editorialNote>
+        <skos:broader>Grundformen der Überarbeitung </skos:broader>
+        <skos:narrower></skos:narrower>
+        <dc:source>Gresillon LH </dc:source>
+        <skos:scopeNote></skos:scopeNote>
+        <skos:related>Segment (K018); Sofortkorrektur; Überschreibung</skos:related>
+        <skos:example_1>es war ja gewiss sehr arg traurig H2 4,4</skos:example_1>
+        <skos:example_2>H1 8: das vertrug sie nicht</skos:example_2>
+        <skos:example_3>H2 73: Grethel/das Mädl</skos:example_3>
+        <skos:definition>Schreibvorgang, durch den ein Segment durch ein anderes ersetzt wird.</skos:definition>
+        <Heading17></Heading17>
+        <Heading18></Heading18>
+        <Heading19></Heading19>
+        <Heading20></Heading20>
+        <Heading21></Heading21>
+        <Heading22></Heading22>
+        <Heading23></Heading23>
+        <Heading24></Heading24>
+        <Heading25></Heading25>
+        <Heading26></Heading26>
+    </row>
+    <row>
+        <vorläufige-ID>K002</vorläufige-ID>
+        <id></id>
+        <skos:prefLabel_de>Tilgung</skos:prefLabel_de>
+        <skos:prefLabel_en></skos:prefLabel_en>
+        <skos:prefLabel_fr></skos:prefLabel_fr>
+        <skos:altLabel_de></skos:altLabel_de>
+        <skos:note>A -> Null</skos:note>
+        <skos:editorialNote></skos:editorialNote>
+        <skos:broader>Grundformen der Überarbeitung; Streichung</skos:broader>
+        <skos:narrower>K003 (Streichung)</skos:narrower>
+        <dc:source>Gresillon LH </dc:source>
+        <skos:scopeNote></skos:scopeNote>
+        <skos:related>Funktionen der Streichung (K003)</skos:related>
+        <skos:example_1>H2 39, oberer Absatz</skos:example_1>
+        <skos:example_2></skos:example_2>
+        <skos:example_3></skos:example_3>
+        <skos:definition>im allgemeinen durch einen Durchstreichungsstrich gekennzeichneter Vorgang; es gibt aber auch Tilgungen ohne Streichung; z.B. kann bei zwei aufeinanderfolgenden Abschnitten der zweite den ersten tilgen, ohne dass der erste durchgestrichen ist.</skos:definition>
+        <Heading17></Heading17>
+        <Heading18></Heading18>
+        <Heading19></Heading19>
+        <Heading20></Heading20>
+        <Heading21></Heading21>
+        <Heading22></Heading22>
+        <Heading23></Heading23>
+        <Heading24></Heading24>
+        <Heading25></Heading25>
+        <Heading26></Heading26>
+    </row>
+    <row>
+        <vorläufige-ID>K003</vorläufige-ID>
+        <id></id>
+        <skos:prefLabel_de>Streichung</skos:prefLabel_de>
+        <skos:prefLabel_en></skos:prefLabel_en>
+        <skos:prefLabel_fr></skos:prefLabel_fr>
+        <skos:altLabel_de></skos:altLabel_de>
+        <skos:note></skos:note>
+        <skos:editorialNote></skos:editorialNote>
+        <skos:broader></skos:broader>
+        <skos:narrower>K002; K 024-028</skos:narrower>
+        <dc:source>Gresillon LH </dc:source>
+        <skos:scopeNote></skos:scopeNote>
+        <skos:related>K002; K 024-028</skos:related>
+        <skos:example_1>alles, was related ist?</skos:example_1>
+        <skos:example_2></skos:example_2>
+        <skos:example_3></skos:example_3>
+        <skos:definition>Tilgung eines geschriebenen Segments, entweder um es durch ein anderes Segment zu ersetzen (Ersetzung) oder um es definit zu tilgen (Tilgung)</skos:definition>
+        <Heading17></Heading17>
+        <Heading18></Heading18>
+        <Heading19></Heading19>
+        <Heading20></Heading20>
+        <Heading21></Heading21>
+        <Heading22></Heading22>
+        <Heading23></Heading23>
+        <Heading24></Heading24>
+        <Heading25></Heading25>
+        <Heading26></Heading26>
+    </row>
+    <row>
+        <vorläufige-ID>K004</vorläufige-ID>
+        <id></id>
+        <skos:prefLabel_de>Erweiterung</skos:prefLabel_de>
+        <skos:prefLabel_en></skos:prefLabel_en>
+        <skos:prefLabel_fr>ajout</skos:prefLabel_fr>
+        <skos:altLabel_de></skos:altLabel_de>
+        <skos:note>Null -> A</skos:note>
+        <skos:editorialNote></skos:editorialNote>
+        <skos:broader>Grundformen der Überarbeitung</skos:broader>
+        <skos:narrower></skos:narrower>
+        <dc:source>Gresillon LH </dc:source>
+        <skos:scopeNote></skos:scopeNote>
+        <skos:related></skos:related>
+        <skos:example_1>H2 2: oder gar, wie ich es ...</skos:example_1>
+        <skos:example_2>H2 16: Warum? warum?</skos:example_2>
+        <skos:example_3>H252: eine brutale Unhöflichkeit</skos:example_3>
+        <skos:definition>semantische und syntaktische Bereicherung durch Einfügen ergänzender Wörter, Syntagmen oder Sätze; Beispiel: "seine Hand" wird erwitert zu "seine weiße Hand".</skos:definition>
+        <Heading17></Heading17>
+        <Heading18></Heading18>
+        <Heading19></Heading19>
+        <Heading20></Heading20>
+        <Heading21></Heading21>
+        <Heading22></Heading22>
+        <Heading23></Heading23>
+        <Heading24></Heading24>
+        <Heading25></Heading25>
+        <Heading26></Heading26>
+    </row>
+    <row>
+        <vorläufige-ID>K005</vorläufige-ID>
+        <id></id>
+        <skos:prefLabel_de>Umstellung</skos:prefLabel_de>
+        <skos:prefLabel_en></skos:prefLabel_en>
+        <skos:prefLabel_fr></skos:prefLabel_fr>
+        <skos:altLabel_de></skos:altLabel_de>
+        <skos:note>AXY -> XAY oder XYA</skos:note>
+        <skos:editorialNote></skos:editorialNote>
+        <skos:broader>Grundformen der Überarbeitung</skos:broader>
+        <skos:narrower></skos:narrower>
+        <dc:source>Gresillon LH </dc:source>
+        <skos:scopeNote></skos:scopeNote>
+        <skos:related></skos:related>
+        <skos:example_1>betrifft die ganze Umstellung</skos:example_1>
+        <skos:example_2></skos:example_2>
+        <skos:example_3></skos:example_3>
+        <skos:definition>Vorgang, bei dem der Platz einer bereits geschriebenen Textstelle verändert wird, z.B. wenn eine bestimmte Episode an eine andere Stelle des Romantextes verschoben wird.</skos:definition>
+        <Heading17></Heading17>
+        <Heading18></Heading18>
+        <Heading19></Heading19>
+        <Heading20></Heading20>
+        <Heading21></Heading21>
+        <Heading22></Heading22>
+        <Heading23></Heading23>
+        <Heading24></Heading24>
+        <Heading25></Heading25>
+        <Heading26></Heading26>
+    </row>
+    <row>
+        <vorläufige-ID>K006</vorläufige-ID>
+        <id></id>
+        <skos:prefLabel_de>Permutation</skos:prefLabel_de>
+        <skos:prefLabel_en></skos:prefLabel_en>
+        <skos:prefLabel_fr></skos:prefLabel_fr>
+        <skos:altLabel_de></skos:altLabel_de>
+        <skos:note></skos:note>
+        <skos:editorialNote></skos:editorialNote>
+        <skos:broader></skos:broader>
+        <skos:narrower></skos:narrower>
+        <dc:source>Gresillon LH </dc:source>
+        <skos:scopeNote></skos:scopeNote>
+        <skos:related></skos:related>
+        <skos:example_1>H26,10 - Abschied von mir genommen</skos:example_1>
+        <skos:example_2>H1 12</skos:example_2>
+        <skos:example_3></skos:example_3>
+        <skos:definition>Vorgang, bei dem die Reihenfolge von zwei Schreibelementen (Wörter, Sätze, Abschnitte oder ganze Kapitel) vertauscht wird -> Umstellung.</skos:definition>
+        <Heading17></Heading17>
+        <Heading18></Heading18>
+        <Heading19></Heading19>
+        <Heading20></Heading20>
+        <Heading21></Heading21>
+        <Heading22></Heading22>
+        <Heading23></Heading23>
+        <Heading24></Heading24>
+        <Heading25></Heading25>
+        <Heading26></Heading26>
+    </row>
+    <row>
+        <vorläufige-ID>K007</vorläufige-ID>
+        <id></id>
+        <skos:prefLabel_de>Korrektur</skos:prefLabel_de>
+        <skos:prefLabel_en></skos:prefLabel_en>
+        <skos:prefLabel_fr></skos:prefLabel_fr>
+        <skos:altLabel_de></skos:altLabel_de>
+        <skos:note></skos:note>
+        <skos:editorialNote></skos:editorialNote>
+        <skos:broader></skos:broader>
+        <skos:narrower></skos:narrower>
+        <dc:source>Gresillon LH </dc:source>
+        <skos:scopeNote></skos:scopeNote>
+        <skos:related></skos:related>
+        <skos:example_1>H2 56: einem -> einer (Raum -> Grotte)</skos:example_1>
+        <skos:example_2></skos:example_2>
+        <skos:example_3></skos:example_3>
+        <skos:definition>Um-Schreibung, die sprachliche Fehler (Grammatik, Syntax, Orthographie) und Schreibfehler (Lapsus) beseitigt oder das Ergebnis einer freien Variante an die anderen syntaktischen Elemente weitergibt -> gebundene Variante</skos:definition>
+        <Heading17></Heading17>
+        <Heading18></Heading18>
+        <Heading19></Heading19>
+        <Heading20></Heading20>
+        <Heading21></Heading21>
+        <Heading22></Heading22>
+        <Heading23></Heading23>
+        <Heading24></Heading24>
+        <Heading25></Heading25>
+        <Heading26></Heading26>
+    </row>
+    <row>
+        <vorläufige-ID>K008</vorläufige-ID>
+        <id></id>
+        <skos:prefLabel_de>Sofortkorrektur</skos:prefLabel_de>
+        <skos:prefLabel_en></skos:prefLabel_en>
+        <skos:prefLabel_fr></skos:prefLabel_fr>
+        <skos:altLabel_de>Schreibvariante</skos:altLabel_de>
+        <skos:note></skos:note>
+        <skos:editorialNote></skos:editorialNote>
+        <skos:broader></skos:broader>
+        <skos:narrower></skos:narrower>
+        <dc:source>Gresillon LH </dc:source>
+        <skos:scopeNote></skos:scopeNote>
+        <skos:related>Ersetzung (K001)</skos:related>
+        <skos:example_1>H2 30: Wie der weiße Carton wiederkam / wieder da lag …</skos:example_1>
+        <skos:example_2>H2 44: das liebe blonde Grethe/Mädel </skos:example_2>
+        <skos:example_3>H2 44: Denn wsie draußen / wieder fort ist</skos:example_3>
+        <skos:definition>Eingriff, durch den z.B. ein Wort sofort gestrichen und rechts daneben durch ddas entsprechende neue Wort ersetzt wird -> Schreibvariante</skos:definition>
+        <Heading17></Heading17>
+        <Heading18></Heading18>
+        <Heading19></Heading19>
+        <Heading20></Heading20>
+        <Heading21></Heading21>
+        <Heading22></Heading22>
+        <Heading23></Heading23>
+        <Heading24></Heading24>
+        <Heading25></Heading25>
+        <Heading26></Heading26>
+    </row>
+    <row>
+        <vorläufige-ID>K009</vorläufige-ID>
+        <id></id>
+        <skos:prefLabel_de>Spätkorrektur</skos:prefLabel_de>
+        <skos:prefLabel_en></skos:prefLabel_en>
+        <skos:prefLabel_fr></skos:prefLabel_fr>
+        <skos:altLabel_de>Lesevariante</skos:altLabel_de>
+        <skos:note></skos:note>
+        <skos:editorialNote></skos:editorialNote>
+        <skos:broader></skos:broader>
+        <skos:narrower></skos:narrower>
+        <dc:source>Gresillon LH </dc:source>
+        <skos:scopeNote></skos:scopeNote>
+        <skos:related>Ersetzung (zwischenzeilig, Blattrand, immateriell)</skos:related>
+        <skos:example_1>H2 31: greifen/ragen</skos:example_1>
+        <skos:example_2>H2 31: vorher/im vorhinein</skos:example_2>
+        <skos:example_3>H2 32: frühmorgens mit der Post (im Zuge der Umstellung!)</skos:example_3>
+        <skos:definition>Eingriff, durch den z.B. ein Wort anlässlich eines kritischen Überlesens gestrichen und
+ersetzt wird; im Unterschied zu der Sofortkorrektur lässt sich im Fall der
+Spätvariante nicht klären, zu welchem Zeitpunkt sie erfolgt; "spät"
+heißt hier nur "nicht sofort" -> Lesevariante.</skos:definition>
+        <Heading17></Heading17>
+        <Heading18></Heading18>
+        <Heading19></Heading19>
+        <Heading20></Heading20>
+        <Heading21></Heading21>
+        <Heading22></Heading22>
+        <Heading23></Heading23>
+        <Heading24></Heading24>
+        <Heading25></Heading25>
+        <Heading26></Heading26>
+    </row>
+    <row>
+        <vorläufige-ID>K010</vorläufige-ID>
+        <id></id>
+        <skos:prefLabel_de>Überschreibung</skos:prefLabel_de>
+        <skos:prefLabel_en></skos:prefLabel_en>
+        <skos:prefLabel_fr></skos:prefLabel_fr>
+        <skos:altLabel_de></skos:altLabel_de>
+        <skos:note></skos:note>
+        <skos:editorialNote></skos:editorialNote>
+        <skos:broader></skos:broader>
+        <skos:narrower></skos:narrower>
+        <dc:source>Gresillon LH </dc:source>
+        <skos:scopeNote></skos:scopeNote>
+        <skos:related></skos:related>
+        <skos:example_1>H2 25: gesagt/gefunden</skos:example_1>
+        <skos:example_2>H1 3:Knieen/Füßen</skos:example_2>
+        <skos:example_3>H1 13: TodtenSterbebett</skos:example_3>
+        <skos:definition>Typ der Ersetzung, wobei die ursprüngliche Einheit nicht durch Darüber- oder Darunterschreiben ersetzt wird, sondern indem man die neue Einheit direkt auf die ursprüngliche schreibt; vor allem üblich bei kurzen Wörtern oder grammatikalischen Korrekturen.</skos:definition>
+        <Heading17></Heading17>
+        <Heading18></Heading18>
+        <Heading19></Heading19>
+        <Heading20></Heading20>
+        <Heading21></Heading21>
+        <Heading22></Heading22>
+        <Heading23></Heading23>
+        <Heading24></Heading24>
+        <Heading25></Heading25>
+        <Heading26></Heading26>
+    </row>
+    <row>
+        <vorläufige-ID>K011</vorläufige-ID>
+        <id></id>
+        <skos:prefLabel_de>Metaschriftlich</skos:prefLabel_de>
+        <skos:prefLabel_en></skos:prefLabel_en>
+        <skos:prefLabel_fr></skos:prefLabel_fr>
+        <skos:altLabel_de></skos:altLabel_de>
+        <skos:note></skos:note>
+        <skos:editorialNote></skos:editorialNote>
+        <skos:broader></skos:broader>
+        <skos:narrower></skos:narrower>
+        <dc:source>Gresillon LH </dc:source>
+        <skos:scopeNote></skos:scopeNote>
+        <skos:related></skos:related>
+        <skos:example_1>H2 56: "bleibt"</skos:example_1>
+        <skos:example_2>K: 12 und 4 verbinden</skos:example_2>
+        <skos:example_3>K: Oder auch, es wäre nur ...</skos:example_3>
+        <skos:definition>charakterisiert jedes geschriebene Zeichen, dessen Inhalt sich auf den Schreibakt selbst, die Bedingungen der Textherstellung und die Arbeit des schriftlichen Formulierens bezieht.</skos:definition>
+        <Heading17></Heading17>
+        <Heading18></Heading18>
+        <Heading19></Heading19>
+        <Heading20></Heading20>
+        <Heading21></Heading21>
+        <Heading22></Heading22>
+        <Heading23></Heading23>
+        <Heading24></Heading24>
+        <Heading25></Heading25>
+        <Heading26></Heading26>
+    </row>
+    <row>
+        <vorläufige-ID>K012</vorläufige-ID>
+        <id></id>
+        <skos:prefLabel_de>Reinschrift</skos:prefLabel_de>
+        <skos:prefLabel_en></skos:prefLabel_en>
+        <skos:prefLabel_fr></skos:prefLabel_fr>
+        <skos:altLabel_de></skos:altLabel_de>
+        <skos:note></skos:note>
+        <skos:editorialNote></skos:editorialNote>
+        <skos:broader></skos:broader>
+        <skos:narrower></skos:narrower>
+        <dc:source>Gresillon LH </dc:source>
+        <skos:scopeNote></skos:scopeNote>
+        <skos:related></skos:related>
+        <skos:example_1>gibt es nicht, ev. bei Frau des Weisen</skos:example_1>
+        <skos:example_2></skos:example_2>
+        <skos:example_3></skos:example_3>
+        <skos:definition>handschriftliches Stadium eines Textes, das grundsätzlich keine Streichungen mehr enthält und grundsätzlich die letzte Phase der Textgenese darstellt; vom Autor selbst oder einem Sekretär angefertigt.</skos:definition>
+        <Heading17></Heading17>
+        <Heading18></Heading18>
+        <Heading19></Heading19>
+        <Heading20></Heading20>
+        <Heading21></Heading21>
+        <Heading22></Heading22>
+        <Heading23></Heading23>
+        <Heading24></Heading24>
+        <Heading25></Heading25>
+        <Heading26></Heading26>
+    </row>
+    <row>
+        <vorläufige-ID>K013</vorläufige-ID>
+        <id></id>
+        <skos:prefLabel_de>Entwurf</skos:prefLabel_de>
+        <skos:prefLabel_en></skos:prefLabel_en>
+        <skos:prefLabel_fr></skos:prefLabel_fr>
+        <skos:altLabel_de></skos:altLabel_de>
+        <skos:note></skos:note>
+        <skos:editorialNote></skos:editorialNote>
+        <skos:broader>textgenetische Stadien</skos:broader>
+        <skos:narrower></skos:narrower>
+        <dc:source>Gresillon LH </dc:source>
+        <skos:scopeNote></skos:scopeNote>
+        <skos:related>Plan, Skizze, Szenaro</skos:related>
+        <skos:example_1>nicht in Bl, sonst: E; Beispiele aus  anderen Bänden</skos:example_1>
+        <skos:example_2></skos:example_2>
+        <skos:example_3></skos:example_3>
+        <skos:definition>frühe, grobe, aber schon strukturierte Form des entstehenden Werkes; verwandte textgenetische Stadien:Plan, Skizze, Szenario.</skos:definition>
+        <Heading17></Heading17>
+        <Heading18></Heading18>
+        <Heading19></Heading19>
+        <Heading20></Heading20>
+        <Heading21></Heading21>
+        <Heading22></Heading22>
+        <Heading23></Heading23>
+        <Heading24></Heading24>
+        <Heading25></Heading25>
+        <Heading26></Heading26>
+    </row>
+    <row>
+        <vorläufige-ID>K014</vorläufige-ID>
+        <id></id>
+        <skos:prefLabel_de>Skizze</skos:prefLabel_de>
+        <skos:prefLabel_en></skos:prefLabel_en>
+        <skos:prefLabel_fr></skos:prefLabel_fr>
+        <skos:altLabel_de></skos:altLabel_de>
+        <skos:note></skos:note>
+        <skos:editorialNote></skos:editorialNote>
+        <skos:broader>textgenetische Stadien</skos:broader>
+        <skos:narrower></skos:narrower>
+        <dc:source>Gresillon LH </dc:source>
+        <skos:scopeNote></skos:scopeNote>
+        <skos:related>Plan, Entwurf, Szenaro</skos:related>
+        <skos:example_1></skos:example_1>
+        <skos:example_2></skos:example_2>
+        <skos:example_3></skos:example_3>
+        <skos:definition>erste schriftliche Form eines Schreibprojektes; fließender Übergang zum Entwurf, der jedoch schon eine Gesamtstruktur aufweist.</skos:definition>
+        <Heading17></Heading17>
+        <Heading18></Heading18>
+        <Heading19></Heading19>
+        <Heading20></Heading20>
+        <Heading21></Heading21>
+        <Heading22></Heading22>
+        <Heading23></Heading23>
+        <Heading24></Heading24>
+        <Heading25></Heading25>
+        <Heading26></Heading26>
+    </row>
+    <row>
+        <vorläufige-ID>K015</vorläufige-ID>
+        <id></id>
+        <skos:prefLabel_de>Szenario</skos:prefLabel_de>
+        <skos:prefLabel_en></skos:prefLabel_en>
+        <skos:prefLabel_fr></skos:prefLabel_fr>
+        <skos:altLabel_de></skos:altLabel_de>
+        <skos:note></skos:note>
+        <skos:editorialNote></skos:editorialNote>
+        <skos:broader>textgenetische Stadien</skos:broader>
+        <skos:narrower></skos:narrower>
+        <dc:source>Gresillon LH </dc:source>
+        <skos:scopeNote></skos:scopeNote>
+        <skos:related>Plan, Entwurf, Skizze</skos:related>
+        <skos:example_1>vielleicht im Kakadu?</skos:example_1>
+        <skos:example_2></skos:example_2>
+        <skos:example_3></skos:example_3>
+        <skos:definition>: eine Art Skript, worin der Autor die groben Linien festhält, die dem Schreibprojekt zugrunde gelegt werden; das Szenario hat mit den Didaskalilen des Theaterstils den Nomaninalstil und die rudimentäre Syntax mit Verb im Präsens gemein. Beispiel: Machärus, Zwingburg, Stadt - Landschrift. - Morgen, es wird Tage, Nebel, König Antipas auf seiner Terrasse (Flaubert).</skos:definition>
+        <Heading17></Heading17>
+        <Heading18></Heading18>
+        <Heading19></Heading19>
+        <Heading20></Heading20>
+        <Heading21></Heading21>
+        <Heading22></Heading22>
+        <Heading23></Heading23>
+        <Heading24></Heading24>
+        <Heading25></Heading25>
+        <Heading26></Heading26>
+    </row>
+    <row>
+        <vorläufige-ID>K016</vorläufige-ID>
+        <id></id>
+        <skos:prefLabel_de>Einfügungszeichen</skos:prefLabel_de>
+        <skos:prefLabel_en></skos:prefLabel_en>
+        <skos:prefLabel_fr></skos:prefLabel_fr>
+        <skos:altLabel_de></skos:altLabel_de>
+        <skos:note></skos:note>
+        <skos:editorialNote></skos:editorialNote>
+        <skos:broader></skos:broader>
+        <skos:narrower></skos:narrower>
+        <dc:source>Gresillon LH </dc:source>
+        <skos:scopeNote></skos:scopeNote>
+        <skos:related>metaschriftlich?</skos:related>
+        <skos:example_1>H2 15, mehrere</skos:example_1>
+        <skos:example_2>auch auf H2 1</skos:example_2>
+        <skos:example_3></skos:example_3>
+        <skos:definition>metaschriftliches Zeichen, das die Stelle kennzeichnet, an der nachträglich eine sprachliche Einheit eingefügt wird.</skos:definition>
+        <Heading17></Heading17>
+        <Heading18></Heading18>
+        <Heading19></Heading19>
+        <Heading20></Heading20>
+        <Heading21></Heading21>
+        <Heading22></Heading22>
+        <Heading23></Heading23>
+        <Heading24></Heading24>
+        <Heading25></Heading25>
+        <Heading26></Heading26>
+    </row>
+    <row>
+        <vorläufige-ID>K017</vorläufige-ID>
+        <id></id>
+        <skos:prefLabel_de>Schreibspur</skos:prefLabel_de>
+        <skos:prefLabel_en></skos:prefLabel_en>
+        <skos:prefLabel_fr></skos:prefLabel_fr>
+        <skos:altLabel_de></skos:altLabel_de>
+        <skos:note></skos:note>
+        <skos:editorialNote></skos:editorialNote>
+        <skos:broader></skos:broader>
+        <skos:narrower></skos:narrower>
+        <dc:source>Gresillon LH </dc:source>
+        <skos:scopeNote></skos:scopeNote>
+        <skos:related></skos:related>
+        <skos:example_1>eigentlich alles ...</skos:example_1>
+        <skos:example_2></skos:example_2>
+        <skos:example_3></skos:example_3>
+        <skos:definition>jede Art schriftlicher Zeichen, die auf dem Schriftträger Spuren hinterlassen.</skos:definition>
+        <Heading17></Heading17>
+        <Heading18></Heading18>
+        <Heading19></Heading19>
+        <Heading20></Heading20>
+        <Heading21></Heading21>
+        <Heading22></Heading22>
+        <Heading23></Heading23>
+        <Heading24></Heading24>
+        <Heading25></Heading25>
+        <Heading26></Heading26>
+    </row>
+    <row>
+        <vorläufige-ID>K018</vorläufige-ID>
+        <id></id>
+        <skos:prefLabel_de>Segment</skos:prefLabel_de>
+        <skos:prefLabel_en></skos:prefLabel_en>
+        <skos:prefLabel_fr></skos:prefLabel_fr>
+        <skos:altLabel_de></skos:altLabel_de>
+        <skos:note></skos:note>
+        <skos:editorialNote></skos:editorialNote>
+        <skos:broader></skos:broader>
+        <skos:narrower></skos:narrower>
+        <dc:source>Gresillon LH </dc:source>
+        <skos:scopeNote></skos:scopeNote>
+        <skos:related></skos:related>
+        <skos:example_1>ein von uns gesetztes Segment</skos:example_1>
+        <skos:example_2>irgendein Wort</skos:example_2>
+        <skos:example_3></skos:example_3>
+        <skos:definition>sprachliche Einheit unterschiedlicher Länge: Wort, Wortgruppe, Satz, Abschnitt, Kapitel</skos:definition>
+        <Heading17></Heading17>
+        <Heading18></Heading18>
+        <Heading19></Heading19>
+        <Heading20></Heading20>
+        <Heading21></Heading21>
+        <Heading22></Heading22>
+        <Heading23></Heading23>
+        <Heading24></Heading24>
+        <Heading25></Heading25>
+        <Heading26></Heading26>
+    </row>
+    <row>
+        <vorläufige-ID>K019</vorläufige-ID>
+        <id></id>
+        <skos:prefLabel_de>Überarbeitung</skos:prefLabel_de>
+        <skos:prefLabel_en></skos:prefLabel_en>
+        <skos:prefLabel_fr></skos:prefLabel_fr>
+        <skos:altLabel_de></skos:altLabel_de>
+        <skos:note></skos:note>
+        <skos:editorialNote>fällt zusammen mit Umstellung</skos:editorialNote>
+        <skos:broader></skos:broader>
+        <skos:narrower></skos:narrower>
+        <dc:source>Gresillon LH </dc:source>
+        <skos:scopeNote></skos:scopeNote>
+        <skos:related></skos:related>
+        <skos:example_1></skos:example_1>
+        <skos:example_2></skos:example_2>
+        <skos:example_3></skos:example_3>
+        <skos:definition>Umschreibung, Umformulierung; setzt ein schon relativ ausgearbeitetes Stadium der Textentstehung voraus.</skos:definition>
+        <Heading17></Heading17>
+        <Heading18></Heading18>
+        <Heading19></Heading19>
+        <Heading20></Heading20>
+        <Heading21></Heading21>
+        <Heading22></Heading22>
+        <Heading23></Heading23>
+        <Heading24></Heading24>
+        <Heading25></Heading25>
+        <Heading26></Heading26>
+    </row>
+    <row>
+        <vorläufige-ID>K020</vorläufige-ID>
+        <id></id>
+        <skos:prefLabel_de>Freie Variante</skos:prefLabel_de>
+        <skos:prefLabel_en></skos:prefLabel_en>
+        <skos:prefLabel_fr></skos:prefLabel_fr>
+        <skos:altLabel_de></skos:altLabel_de>
+        <skos:note></skos:note>
+        <skos:editorialNote></skos:editorialNote>
+        <skos:broader></skos:broader>
+        <skos:narrower></skos:narrower>
+        <dc:source>Gresillon LH </dc:source>
+        <skos:scopeNote></skos:scopeNote>
+        <skos:related></skos:related>
+        <skos:example_1>H2 16: das Gefühl / die Empfindung</skos:example_1>
+        <skos:example_2></skos:example_2>
+        <skos:example_3></skos:example_3>
+        <skos:definition>Umformulierung, die nicht von grammatikalischen (morphologischen, syntaktischen oder orthographischen) Regeln abhängt.</skos:definition>
+        <Heading17></Heading17>
+        <Heading18></Heading18>
+        <Heading19></Heading19>
+        <Heading20></Heading20>
+        <Heading21></Heading21>
+        <Heading22></Heading22>
+        <Heading23></Heading23>
+        <Heading24></Heading24>
+        <Heading25></Heading25>
+        <Heading26></Heading26>
+    </row>
+    <row>
+        <vorläufige-ID>K021</vorläufige-ID>
+        <id></id>
+        <skos:prefLabel_de>Gebundene Variante</skos:prefLabel_de>
+        <skos:prefLabel_en></skos:prefLabel_en>
+        <skos:prefLabel_fr></skos:prefLabel_fr>
+        <skos:altLabel_de></skos:altLabel_de>
+        <skos:note></skos:note>
+        <skos:editorialNote></skos:editorialNote>
+        <skos:broader></skos:broader>
+        <skos:narrower></skos:narrower>
+        <dc:source>Gresillon LH </dc:source>
+        <skos:scopeNote></skos:scopeNote>
+        <skos:related></skos:related>
+        <skos:example_1>H2 16: Und dann kam/schoss mir die Phrase ins Ohr/durch den Kopf</skos:example_1>
+        <skos:example_2></skos:example_2>
+        <skos:example_3></skos:example_3>
+        <skos:definition>Umformulierung, die an grammatikalsche Gesetzmäßigkeiten der Sprache gebunden ist (Korrektur) oder das Ergebnis einer freien Variante auf den Rest des Satzes überträgt</skos:definition>
+        <Heading17></Heading17>
+        <Heading18></Heading18>
+        <Heading19></Heading19>
+        <Heading20></Heading20>
+        <Heading21></Heading21>
+        <Heading22></Heading22>
+        <Heading23></Heading23>
+        <Heading24></Heading24>
+        <Heading25></Heading25>
+        <Heading26></Heading26>
+    </row>
+    <row>
+        <vorläufige-ID>K022</vorläufige-ID>
+        <id></id>
+        <skos:prefLabel_de>Unentschiedene Variante</skos:prefLabel_de>
+        <skos:prefLabel_en></skos:prefLabel_en>
+        <skos:prefLabel_fr></skos:prefLabel_fr>
+        <skos:altLabel_de></skos:altLabel_de>
+        <skos:note></skos:note>
+        <skos:editorialNote></skos:editorialNote>
+        <skos:broader></skos:broader>
+        <skos:narrower></skos:narrower>
+        <dc:source>Gresillon LH </dc:source>
+        <skos:scopeNote></skos:scopeNote>
+        <skos:related></skos:related>
+        <skos:example_1></skos:example_1>
+        <skos:example_2></skos:example_2>
+        <skos:example_3></skos:example_3>
+        <skos:definition>mehrere nebeneinander bestehende Lösungen, von denen keine gestrichen ist.</skos:definition>
+        <Heading17></Heading17>
+        <Heading18></Heading18>
+        <Heading19></Heading19>
+        <Heading20></Heading20>
+        <Heading21></Heading21>
+        <Heading22></Heading22>
+        <Heading23></Heading23>
+        <Heading24></Heading24>
+        <Heading25></Heading25>
+        <Heading26></Heading26>
+    </row>
+    <row>
+        <vorläufige-ID>K023</vorläufige-ID>
+        <id></id>
+        <skos:prefLabel_de>Blatt</skos:prefLabel_de>
+        <skos:prefLabel_en></skos:prefLabel_en>
+        <skos:prefLabel_fr></skos:prefLabel_fr>
+        <skos:altLabel_de></skos:altLabel_de>
+        <skos:note>...</skos:note>
+        <skos:editorialNote></skos:editorialNote>
+        <skos:broader></skos:broader>
+        <skos:narrower></skos:narrower>
+        <dc:source>Gresillon LH </dc:source>
+        <skos:scopeNote></skos:scopeNote>
+        <skos:related></skos:related>
+        <skos:example_1></skos:example_1>
+        <skos:example_2></skos:example_2>
+        <skos:example_3></skos:example_3>
+        <skos:definition>gängige Bezeichnung für Schriftträger aus Papier; ein Blatt kann von sehr unterschiedlichem Format sein; es besitzt zwei Seiten, die Vorder- und die Rückseite (auch als rector und verso bezeichnet); [...]</skos:definition>
+        <Heading17></Heading17>
+        <Heading18></Heading18>
+        <Heading19></Heading19>
+        <Heading20></Heading20>
+        <Heading21></Heading21>
+        <Heading22></Heading22>
+        <Heading23></Heading23>
+        <Heading24></Heading24>
+        <Heading25></Heading25>
+        <Heading26></Heading26>
+    </row>
+    <row>
+        <vorläufige-ID></vorläufige-ID>
+        <id></id>
+        <skos:prefLabel_de></skos:prefLabel_de>
+        <skos:prefLabel_en></skos:prefLabel_en>
+        <skos:prefLabel_fr></skos:prefLabel_fr>
+        <skos:altLabel_de></skos:altLabel_de>
+        <skos:note></skos:note>
+        <skos:editorialNote></skos:editorialNote>
+        <skos:broader></skos:broader>
+        <skos:narrower></skos:narrower>
+        <dc:source>Gresillon LH </dc:source>
+        <skos:scopeNote></skos:scopeNote>
+        <skos:related></skos:related>
+        <skos:example_1></skos:example_1>
+        <skos:example_2></skos:example_2>
+        <skos:example_3></skos:example_3>
+        <skos:definition></skos:definition>
+        <Heading17></Heading17>
+        <Heading18></Heading18>
+        <Heading19></Heading19>
+        <Heading20></Heading20>
+        <Heading21></Heading21>
+        <Heading22></Heading22>
+        <Heading23></Heading23>
+        <Heading24></Heading24>
+        <Heading25></Heading25>
+        <Heading26></Heading26>
+    </row>
+    <row>
+        <vorläufige-ID>K024</vorläufige-ID>
+        <id></id>
+        <skos:prefLabel_de>Neuformulierung</skos:prefLabel_de>
+        <skos:prefLabel_en></skos:prefLabel_en>
+        <skos:prefLabel_fr></skos:prefLabel_fr>
+        <skos:altLabel_de></skos:altLabel_de>
+        <skos:note></skos:note>
+        <skos:editorialNote></skos:editorialNote>
+        <skos:broader>Funktionen der Streichung (K003)</skos:broader>
+        <skos:narrower></skos:narrower>
+        <dc:source>Gresillon LH </dc:source>
+        <skos:scopeNote></skos:scopeNote>
+        <skos:related>Funktionen der Streichung (K003)</skos:related>
+        <skos:example_1>H2 24: Grübeln statt Nachdenklichkeit; H2 36: gespenstisches statt sonderbares … </skos:example_1>
+        <skos:example_2>H2 36: gespenstisches statt sonderbares</skos:example_2>
+        <skos:example_3>H2 37: ihre stillen Seelen als ihre duftenden</skos:example_3>
+        <skos:definition></skos:definition>
+        <Heading17></Heading17>
+        <Heading18></Heading18>
+        <Heading19></Heading19>
+        <Heading20></Heading20>
+        <Heading21></Heading21>
+        <Heading22></Heading22>
+        <Heading23></Heading23>
+        <Heading24></Heading24>
+        <Heading25></Heading25>
+        <Heading26></Heading26>
+    </row>
+    <row>
+        <vorläufige-ID>K025</vorläufige-ID>
+        <id></id>
+        <skos:prefLabel_de>Verschiebung des Segments</skos:prefLabel_de>
+        <skos:prefLabel_en></skos:prefLabel_en>
+        <skos:prefLabel_fr></skos:prefLabel_fr>
+        <skos:altLabel_de></skos:altLabel_de>
+        <skos:note></skos:note>
+        <skos:editorialNote></skos:editorialNote>
+        <skos:broader>Funktionen der Streichung (K003)</skos:broader>
+        <skos:narrower></skos:narrower>
+        <dc:source>Gresillon LH </dc:source>
+        <skos:scopeNote></skos:scopeNote>
+        <skos:related>Funktionen der Streichung (K003)</skos:related>
+        <skos:example_1>zB. 4 u 12 verbinden</skos:example_1>
+        <skos:example_2></skos:example_2>
+        <skos:example_3></skos:example_3>
+        <skos:definition></skos:definition>
+        <Heading17></Heading17>
+        <Heading18></Heading18>
+        <Heading19></Heading19>
+        <Heading20></Heading20>
+        <Heading21></Heading21>
+        <Heading22></Heading22>
+        <Heading23></Heading23>
+        <Heading24></Heading24>
+        <Heading25></Heading25>
+        <Heading26></Heading26>
+    </row>
+    <row>
+        <vorläufige-ID>K026</vorläufige-ID>
+        <id></id>
+        <skos:prefLabel_de>Sichtbare Streichung (lesbarer Text)</skos:prefLabel_de>
+        <skos:prefLabel_en></skos:prefLabel_en>
+        <skos:prefLabel_fr></skos:prefLabel_fr>
+        <skos:altLabel_de></skos:altLabel_de>
+        <skos:note></skos:note>
+        <skos:editorialNote></skos:editorialNote>
+        <skos:broader>Formen der Streichung (K003)</skos:broader>
+        <skos:narrower></skos:narrower>
+        <dc:source>Gresillon LH </dc:source>
+        <skos:scopeNote></skos:scopeNote>
+        <skos:related>Formen der Streichung (K003)</skos:related>
+        <skos:example_1>H2 59 (zeilenübergreifend und einzelne Zeilen)</skos:example_1>
+        <skos:example_2>H2 56</skos:example_2>
+        <skos:example_3></skos:example_3>
+        <skos:definition></skos:definition>
+        <Heading17></Heading17>
+        <Heading18></Heading18>
+        <Heading19></Heading19>
+        <Heading20></Heading20>
+        <Heading21></Heading21>
+        <Heading22></Heading22>
+        <Heading23></Heading23>
+        <Heading24></Heading24>
+        <Heading25></Heading25>
+        <Heading26></Heading26>
+    </row>
+    <row>
+        <vorläufige-ID>K027</vorläufige-ID>
+        <id></id>
+        <skos:prefLabel_de>Tintenklecks (o. ä.) (unslesbarer Text)</skos:prefLabel_de>
+        <skos:prefLabel_en></skos:prefLabel_en>
+        <skos:prefLabel_fr></skos:prefLabel_fr>
+        <skos:altLabel_de></skos:altLabel_de>
+        <skos:note></skos:note>
+        <skos:editorialNote></skos:editorialNote>
+        <skos:broader>Formen der Streichung (K003)</skos:broader>
+        <skos:narrower></skos:narrower>
+        <dc:source>Gresillon LH </dc:source>
+        <skos:scopeNote></skos:scopeNote>
+        <skos:related>Formen der Streichung (K003)</skos:related>
+        <skos:example_1>nicht wirklich; ev. H2 27</skos:example_1>
+        <skos:example_2></skos:example_2>
+        <skos:example_3></skos:example_3>
+        <skos:definition></skos:definition>
+        <Heading17></Heading17>
+        <Heading18></Heading18>
+        <Heading19></Heading19>
+        <Heading20></Heading20>
+        <Heading21></Heading21>
+        <Heading22></Heading22>
+        <Heading23></Heading23>
+        <Heading24></Heading24>
+        <Heading25></Heading25>
+        <Heading26></Heading26>
+    </row>
+    <row>
+        <vorläufige-ID>K028</vorläufige-ID>
+        <id></id>
+        <skos:prefLabel_de>immaterielle Streichung</skos:prefLabel_de>
+        <skos:prefLabel_en></skos:prefLabel_en>
+        <skos:prefLabel_fr></skos:prefLabel_fr>
+        <skos:altLabel_de></skos:altLabel_de>
+        <skos:note></skos:note>
+        <skos:editorialNote></skos:editorialNote>
+        <skos:broader>Formen der Streichung (K003)</skos:broader>
+        <skos:narrower></skos:narrower>
+        <dc:source>Gresillon LH </dc:source>
+        <skos:scopeNote></skos:scopeNote>
+        <skos:related>Formen der Streichung (K003)</skos:related>
+        <skos:example_1>eher nicht bei Schnitzler</skos:example_1>
+        <skos:example_2></skos:example_2>
+        <skos:example_3></skos:example_3>
+        <skos:definition></skos:definition>
+        <Heading17></Heading17>
+        <Heading18></Heading18>
+        <Heading19></Heading19>
+        <Heading20></Heading20>
+        <Heading21></Heading21>
+        <Heading22></Heading22>
+        <Heading23></Heading23>
+        <Heading24></Heading24>
+        <Heading25></Heading25>
+        <Heading26></Heading26>
+    </row>
+    <row>
+        <vorläufige-ID>K029</vorläufige-ID>
+        <id></id>
+        <skos:prefLabel_de>Plan</skos:prefLabel_de>
+        <skos:prefLabel_en></skos:prefLabel_en>
+        <skos:prefLabel_fr></skos:prefLabel_fr>
+        <skos:altLabel_de></skos:altLabel_de>
+        <skos:note></skos:note>
+        <skos:editorialNote></skos:editorialNote>
+        <skos:broader>textgenetische Stadien</skos:broader>
+        <skos:narrower></skos:narrower>
+        <dc:source>Gresillon LH </dc:source>
+        <skos:scopeNote></skos:scopeNote>
+        <skos:related>Entwurf, Skizze, Szenaro</skos:related>
+        <skos:example_1>K</skos:example_1>
+        <skos:example_2></skos:example_2>
+        <skos:example_3></skos:example_3>
+        <skos:definition>keine eigene Def. bei AG, entspricht vielleicht unserem Konzept K?</skos:definition>
+        <Heading17></Heading17>
+        <Heading18></Heading18>
+        <Heading19></Heading19>
+        <Heading20></Heading20>
+        <Heading21></Heading21>
+        <Heading22></Heading22>
+        <Heading23></Heading23>
+        <Heading24></Heading24>
+        <Heading25></Heading25>
+        <Heading26></Heading26>
+    </row>
+    <row>
+        <vorläufige-ID></vorläufige-ID>
+        <id></id>
+        <skos:prefLabel_de></skos:prefLabel_de>
+        <skos:prefLabel_en></skos:prefLabel_en>
+        <skos:prefLabel_fr></skos:prefLabel_fr>
+        <skos:altLabel_de></skos:altLabel_de>
+        <skos:note></skos:note>
+        <skos:editorialNote></skos:editorialNote>
+        <skos:broader></skos:broader>
+        <skos:narrower></skos:narrower>
+        <dc:source></dc:source>
+        <skos:scopeNote></skos:scopeNote>
+        <skos:related></skos:related>
+        <skos:example_1></skos:example_1>
+        <skos:example_2></skos:example_2>
+        <skos:example_3></skos:example_3>
+        <skos:definition></skos:definition>
+        <Heading17></Heading17>
+        <Heading18></Heading18>
+        <Heading19></Heading19>
+        <Heading20></Heading20>
+        <Heading21></Heading21>
+        <Heading22></Heading22>
+        <Heading23></Heading23>
+        <Heading24></Heading24>
+        <Heading25></Heading25>
+        <Heading26></Heading26>
+    </row>
+    <row>
+        <vorläufige-ID>K030</vorläufige-ID>
+        <id></id>
+        <skos:prefLabel_de>Grundformen der Überarbeitung</skos:prefLabel_de>
+        <skos:prefLabel_en></skos:prefLabel_en>
+        <skos:prefLabel_fr></skos:prefLabel_fr>
+        <skos:altLabel_de></skos:altLabel_de>
+        <skos:note></skos:note>
+        <skos:editorialNote></skos:editorialNote>
+        <skos:broader></skos:broader>
+        <skos:narrower>K001; K002; K004; K005</skos:narrower>
+        <dc:source>Gresillon LH </dc:source>
+        <skos:scopeNote></skos:scopeNote>
+        <skos:related></skos:related>
+        <skos:example_1></skos:example_1>
+        <skos:example_2></skos:example_2>
+        <skos:example_3></skos:example_3>
+        <skos:definition></skos:definition>
+        <Heading17></Heading17>
+        <Heading18></Heading18>
+        <Heading19></Heading19>
+        <Heading20></Heading20>
+        <Heading21></Heading21>
+        <Heading22></Heading22>
+        <Heading23></Heading23>
+        <Heading24></Heading24>
+        <Heading25></Heading25>
+        <Heading26></Heading26>
+    </row>
+</root>
