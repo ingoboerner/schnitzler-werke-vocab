@@ -1038,5 +1038,13 @@
         <skos:inScheme rdf:resource="http://vocabs.acdh.oeaw.ac.at/schnitzler-werke-terms/v1.0/"/>
     </skos:Concept>
     
+    <!-- Frühwerk -->
+    <skos:Concept rdf:about="http://vocabs.acdh.oeaw.ac.at/schnitzler-werke-terms/v1.0/FRWK">
+        <skos:prefLabel xml:lang="de">Frühwerk</skos:prefLabel>
+        <skos:note xml:lang="de">Schnitzlers Werk ab Beginn seiner literarischen Tätigkeit (Mitte/Ende der 1880er Jahre bis 1904)</skos:note>
+        <skos:inScheme rdf:resource="http://vocabs.acdh.oeaw.ac.at/schnitzler-werke-terms/v1.0/"/>
+    </skos:Concept>
+    
+    
 
 </rdf:RDF>
