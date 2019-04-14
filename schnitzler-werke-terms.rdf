@@ -3,6 +3,7 @@
     xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:dct="http://purl.org/dc/terms/"
     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#">
     <skos:ConceptScheme rdf:about="http://vocabs.acdh.oeaw.ac.at/schnitzler-werke-terms/v1.0/">
+        <rdfs:label>Schnitzler Frühwerk Begriffe</rdfs:label>
         <dct:title xml:lang="de">Schnitzler Frühwerk Begriffe</dct:title>
         <dct:creator>Ingo Börner</dct:creator>
         <dct:creator>Isabella Schwentner</dct:creator>
@@ -14,8 +15,9 @@
     <!-- Streichung -->
     <skos:Concept rdf:about="http://vocabs.acdh.oeaw.ac.at/schnitzler-werke-terms/v1.0/STRE">
         <skos:prefLabel xml:lang="de">Streichung</skos:prefLabel>
-        <skos:note xml:lang="de">verstanden wie bei CG; Oberbegriff zu den Funktionen und Formen der Streichung</skos:note>
-        <skos:editorialNote xml:lang="de">auch CG</skos:editorialNote>
+        <skos:note xml:lang="de">hat lt. Grésillon drei Funktionen: Neuformulierung, Verschiebung des Segments an eine andere Stelle und Tilgung. Sie tritt in drei Gestalten auf: sichtbar als Strich oder Schlangenlinie (Text darunter bleibt lesbar); sichtbar als Tintenfleck (Text darunter nicht lesbar) und als immaterielle Annullierung (Wiederholung an anderer Stelle ohne sichtbare Streichung)</skos:note>
+        <skos:editorialNote xml:lang="de">entspricht der Definition der CG. Oberbegriff zu den Funktionen und Formen der Streichung</skos:editorialNote>
+        <skos:closeMatch rdf:resource="http://vocabs.acdh.oeaw.ac.at/tgg/v1.0/K286"/>
         <skos:inScheme rdf:resource="http://vocabs.acdh.oeaw.ac.at/schnitzler-werke-terms/v1.0/"/>
     </skos:Concept>
 
@@ -23,12 +25,31 @@
     <!-- Überschreibung -->
     <skos:Concept rdf:about="http://vocabs.acdh.oeaw.ac.at/schnitzler-werke-terms/v1.0/UBER">
         <skos:prefLabel xml:lang="de">Überschreibung</skos:prefLabel>
-        <skos:note xml:lang="de">verstanden wie bei CG, anders dargestellt (in Transkription)</skos:note>
-        <skos:editorialNote xml:lang="de">auch CG</skos:editorialNote>
+        <skos:note xml:lang="de">Ersetzung eines Segments (meist einzelne Buchstaben, aber auch Wörter) an der gleichen Stelle.</skos:note>
+        <skos:editorialNote xml:lang="de">Entspricht der Definition der CG; allerdings ist dort die Darstellung anders vorgeschlagen.</skos:editorialNote>
+        <skos:related rdf:resource="http://vocabs.acdh.oeaw.ac.at/schnitzler-werke-terms/v1.0/UBER_E"/>
+        <skos:related rdf:resource="http://vocabs.acdh.oeaw.ac.at/schnitzler-werke-terms/v1.0/UBER_N"/>
+        <skos:closeMatch rdf:resource="http://vocabs.acdh.oeaw.ac.at/tgg/v1.0/K330"/>
         <skos:inScheme rdf:resource="http://vocabs.acdh.oeaw.ac.at/schnitzler-werke-terms/v1.0/"/>
     </skos:Concept>
-
-
+    
+    <!-- Überschriebene Einheit -->
+    <skos:Concept rdf:about="http://vocabs.acdh.oeaw.ac.at/schnitzler-werke-terms/v1.0/UBER_E">
+        <skos:prefLabel xml:lang="de">Überschriebene Einheit</skos:prefLabel>
+        <skos:note xml:lang="de">Überschriebene und ersetzte Einheit.</skos:note>
+        <skos:related rdf:resource="http://vocabs.acdh.oeaw.ac.at/schnitzler-werke-terms/v1.0/UBER"/>
+        <skos:inScheme rdf:resource="http://vocabs.acdh.oeaw.ac.at/schnitzler-werke-terms/v1.0/"/>
+    </skos:Concept>
+    
+    <!-- Überschreibende Einheit -->
+    <skos:Concept rdf:about="http://vocabs.acdh.oeaw.ac.at/schnitzler-werke-terms/v1.0/UBER_N">
+        <skos:prefLabel xml:lang="de">Überschreibende Einheit</skos:prefLabel>
+        <skos:note xml:lang="de">Überschreibende Einheit, zumeist Neuformulierung.</skos:note>
+        <skos:related rdf:resource="http://vocabs.acdh.oeaw.ac.at/schnitzler-werke-terms/v1.0/UBER"/>
+        <skos:inScheme rdf:resource="http://vocabs.acdh.oeaw.ac.at/schnitzler-werke-terms/v1.0/"/>
+    </skos:Concept>
+    
+    
     <!-- Verschiebung -->
     <skos:Concept rdf:about="http://vocabs.acdh.oeaw.ac.at/schnitzler-werke-terms/v1.0/VERS">
         <skos:prefLabel xml:lang="de">Verschiebung</skos:prefLabel>
@@ -36,6 +57,7 @@
             Handschrift verschoben; bei CG Funktion der Streichung</skos:note>
         <skos:inScheme rdf:resource="http://vocabs.acdh.oeaw.ac.at/schnitzler-werke-terms/v1.0/"/>
     </skos:Concept>
+    <!-- Hier ist mir unklar, mit welchem Konzept aus TGG das verknüpft werden soll -->
 
 
     <!-- Umordnung -->
@@ -51,9 +73,9 @@
     <!-- Entkonkretisierung -->
     <skos:Concept rdf:about="http://vocabs.acdh.oeaw.ac.at/schnitzler-werke-terms/v1.0/ENTK">
         <skos:prefLabel xml:lang="de">Entkonkretisierung</skos:prefLabel>
-        <skos:altLabel>Anonymisierung</skos:altLabel>
-        <skos:note xml:lang="de">Vorgang in einer späteren Arbeitsphase, bei dem Schnitzler wiedererkennbare
-            Details/Elemente tilgt oder verschleiert</skos:note>
+        <skos:altLabel xml:lang="de">Anonymisierung</skos:altLabel>
+        <skos:note xml:lang="de">Typischer Vorgang bei Arthur Schnitzler, bestimmte möglicherweise wiedererkennbare Details (oft biographischer Natur), im Text zurückzunehmen oder zu tilgen;
+            Vorgang in einer späteren Arbeitsphase.</skos:note>
         <skos:inScheme rdf:resource="http://vocabs.acdh.oeaw.ac.at/schnitzler-werke-terms/v1.0/"/>
     </skos:Concept>
 
@@ -87,8 +109,8 @@
 
     <!-- Intentionale Unterstreichung -->
     <skos:Concept rdf:about="http://vocabs.acdh.oeaw.ac.at/schnitzler-werke-terms/v1.0/INTU">
-        <skos:prefLabel xml:lang="de">Intentionale/intendierte Unterstreichung</skos:prefLabel>
-        <skos:prefLabel xml:lang="de">Intendierte Unterstreichung</skos:prefLabel>
+        <skos:prefLabel xml:lang="de">Intentionale Unterstreichung</skos:prefLabel>
+        <skos:altLabel xml:lang="de">Intendierte Unterstreichung</skos:altLabel>
         <skos:inScheme rdf:resource="http://vocabs.acdh.oeaw.ac.at/schnitzler-werke-terms/v1.0/"/>
     </skos:Concept>
 
@@ -96,8 +118,9 @@
     <!-- Feile -->
     <skos:Concept rdf:about="http://vocabs.acdh.oeaw.ac.at/schnitzler-werke-terms/v1.0/FEIL">
         <skos:prefLabel xml:lang="de">Feile</skos:prefLabel>
-        <skos:note xml:lang="de">stilistische Überarbeitung – oft syntaktische Änderungen,
-            betreffen Rhythmik und Satzmelodie – in der letzten Arbeitsphase</skos:note>
+        <skos:note xml:lang="de">Arthur Schnitzlers Begriff für eine stilistische Überarbeitung seiner Texte in der letzten Arbeitsphase. Die Änderungen sind oftmals syntaktischer Art und betreffen v. a. die Rhythmik und Satzmelodie.</skos:note>
+        <skos:example>Am 4.10.1894 vermerkt Schnitzler im Tagebuch: “Liebelei Vorm. beendet. Werde noch viel feilen müssen.“ Und nicht ganz eine Woche später (10.10. 1894:)  “Am 2. Akt der Liebelei mit Unbehagen gefeilt.”</skos:example>
+        <dct:source>Fliedl, Konstanze: Schrift und Schreiben, S. 149f.</dct:source>
         <skos:inScheme rdf:resource="http://vocabs.acdh.oeaw.ac.at/schnitzler-werke-terms/v1.0/"/>
     </skos:Concept>
 
@@ -106,8 +129,10 @@
     <skos:Concept rdf:about="http://vocabs.acdh.oeaw.ac.at/schnitzler-werke-terms/v1.0/ERGZ">
         <skos:prefLabel xml:lang="de">Ergänzung / Erweiterung</skos:prefLabel>
         <skos:altLabel xml:lang="de">Erweiterung</skos:altLabel>
-        <skos:note xml:lang="de">Hinzufügung, Erweiterung, entspricht CG: Erweiterung; CG: Null-&gt;
-            A</skos:note>
+        <skos:note xml:lang="de">Hinzufügung von neuem Text (im Gegensatz zur Neuformulierung, die einer vorherigen Streichung bedarf). Null → A</skos:note>
+        <skos:editorialNote xml:lang="de">entspricht CG: Erweiterung;</skos:editorialNote>
+        <skos:narrower rdf:resource="http://vocabs.acdh.oeaw.ac.at/schnitzler-werke-terms/v1.0/EINF"/>
+        <skos:closeMatch rdf:resource="http://vocabs.acdh.oeaw.ac.at/tgg/v1.0/K074"/>
         <skos:inScheme rdf:resource="http://vocabs.acdh.oeaw.ac.at/schnitzler-werke-terms/v1.0/"/>
     </skos:Concept>
 
@@ -117,6 +142,7 @@
         <skos:prefLabel xml:lang="de">Einfügung</skos:prefLabel>
         <skos:note xml:lang="de">Hinzufügung in begrenztem Raum (zwischen Wörtern oder Zeilen);
             Unterform von Erweiterung</skos:note>
+        <skos:broader rdf:resource="http://vocabs.acdh.oeaw.ac.at/schnitzler-werke-terms/v1.0/ERGZ"/>
         <skos:inScheme rdf:resource="http://vocabs.acdh.oeaw.ac.at/schnitzler-werke-terms/v1.0/"/>
     </skos:Concept>
 
@@ -124,8 +150,10 @@
     <!-- Ersetzung -->
     <skos:Concept rdf:about="http://vocabs.acdh.oeaw.ac.at/schnitzler-werke-terms/v1.0/ERSE">
         <skos:prefLabel xml:lang="de">Ersetzung</skos:prefLabel>
-        <skos:note xml:lang="de">CG; A -&gt; B: Ersetzung eines gestrichenen Segments durch ein
-            neues;</skos:note>
+        <skos:note xml:lang="de">Schreibvorgang, bei dem ein gestrichenes Segment durch ein anderes (neu formuliertes) ersetzt wird. Formel: A → B
+            Die Ersetzung beinhaltet demnach die Streichung und Neuformulierung eines Segments.</skos:note>
+        <skos:editorialNote>Entspricht der Definition der CG.</skos:editorialNote>
+        <skos:closeMatch rdf:resource="http://vocabs.acdh.oeaw.ac.at/tgg/v1.0/K071"/>
         <skos:inScheme rdf:resource="http://vocabs.acdh.oeaw.ac.at/schnitzler-werke-terms/v1.0/"/>
     </skos:Concept>
 
@@ -142,7 +170,8 @@
     <!-- Tilgung -->
     <skos:Concept rdf:about="http://vocabs.acdh.oeaw.ac.at/schnitzler-werke-terms/v1.0/TILG">
         <skos:prefLabel xml:lang="de">Tilgung</skos:prefLabel>
-        <skos:note xml:lang="de">von CG; A -&gt; Null; Funktion der Funktion</skos:note>
+        <skos:note xml:lang="de">Ersatzlose Streichung. Entspricht der Definition der CG. Dort: Formel: A → Null, Funktion der Streichung.</skos:note>
+        <skos:closeMatch rdf:resource="http://vocabs.acdh.oeaw.ac.at/tgg/v1.0/K320"/>
         <skos:inScheme rdf:resource="http://vocabs.acdh.oeaw.ac.at/schnitzler-werke-terms/v1.0/"/>
     </skos:Concept>
 
@@ -150,8 +179,9 @@
     <!-- Sofortkorrektur -->
     <skos:Concept rdf:about="http://vocabs.acdh.oeaw.ac.at/schnitzler-werke-terms/v1.0/SOFK">
         <skos:prefLabel xml:lang="de">Sofortkorrektur</skos:prefLabel>
-        <skos:note xml:lang="de">von CG; Eingriff, durch den z.B. ein Wort sofort gestrichen und
-            rechts daneben durch das entsprechende neue Wort ersetzt wird (Def von CG)</skos:note>
+        <skos:note xml:lang="de">Eingriff, durch den ein Segment gestrichen und sofort in der Zeile daneben ersetzt wird.</skos:note>
+        <skos:editorialNote xml:lang="de"> Entspricht der Definition der CG.</skos:editorialNote>
+        <skos:closeMatch rdf:resource="http://vocabs.acdh.oeaw.ac.at/tgg/v1.0/K215"/>
         <skos:inScheme rdf:resource="http://vocabs.acdh.oeaw.ac.at/schnitzler-werke-terms/v1.0/"/>
     </skos:Concept>
 
@@ -168,8 +198,9 @@
     <!-- Umstellung -->
     <skos:Concept rdf:about="http://vocabs.acdh.oeaw.ac.at/schnitzler-werke-terms/v1.0/TRAN">
         <skos:prefLabel xml:lang="de">Umstellung auf Wort/Satzebene</skos:prefLabel>
-        <skos:note xml:lang="de">Permutation bei CG; entspricht unserer transposition - kleinere
+        <skos:note xml:lang="de">Permutation bei CG; entspricht unserer Transposition - kleinere
             Ebene als UMOS</skos:note>
+        <skos:closeMatch rdf:resource="http://vocabs.acdh.oeaw.ac.at/tgg/v1.0/K173"/>
         <skos:inScheme rdf:resource="http://vocabs.acdh.oeaw.ac.at/schnitzler-werke-terms/v1.0/"/>
     </skos:Concept>
 
@@ -177,7 +208,8 @@
     <!-- Neuformulierung -->
     <skos:Concept rdf:about="http://vocabs.acdh.oeaw.ac.at/schnitzler-werke-terms/v1.0/NEUF">
         <skos:prefLabel xml:lang="de">Neuformulierung</skos:prefLabel>
-        <skos:note xml:lang="de">bei CG: Funktionen der Streichung</skos:note>
+        <skos:note xml:lang="de">Ersetzt ein gestrichenes Segment. Bei CG: Funktion der Streichung</skos:note>
+        <skos:editorialNote>Bei CG: Funktion der Streichung; im TGG nicht enthalten</skos:editorialNote>
         <skos:inScheme rdf:resource="http://vocabs.acdh.oeaw.ac.at/schnitzler-werke-terms/v1.0/"/>
     </skos:Concept>
 
@@ -202,7 +234,8 @@
     <!-- Verdeutlichung -->
     <skos:Concept rdf:about="http://vocabs.acdh.oeaw.ac.at/schnitzler-werke-terms/v1.0/VERD">
         <skos:prefLabel xml:lang="de">Verdeutlichung</skos:prefLabel>
-        <skos:note xml:lang="de">sh. Def. / nicht in CG, oder?</skos:note>
+        <skos:note xml:lang="de">Nachträgliches Nachziehen einzelner Graphe zur Verdeutlichung.</skos:note>
+        <skos:editorialNote xml:lang="de">sh. Def. / nicht in CG, oder?</skos:editorialNote>
         <skos:inScheme rdf:resource="http://vocabs.acdh.oeaw.ac.at/schnitzler-werke-terms/v1.0/"/>
     </skos:Concept>
 
@@ -211,16 +244,18 @@
     <skos:Concept rdf:about="http://vocabs.acdh.oeaw.ac.at/schnitzler-werke-terms/v1.0/ENTZ">
         <skos:prefLabel xml:lang="de">Entzifferung</skos:prefLabel>
         <skos:note xml:lang="de">Entifferzungsvorgang = wie CG</skos:note>
+        <skos:closeMatch rdf:resource="http://vocabs.acdh.oeaw.ac.at/tgg/v1.0/K063"/>
         <skos:inScheme rdf:resource="http://vocabs.acdh.oeaw.ac.at/schnitzler-werke-terms/v1.0/"/>
     </skos:Concept>
 
 
     <!-- Fragliche Entzifferung -->
     <skos:Concept rdf:about="http://vocabs.acdh.oeaw.ac.at/schnitzler-werke-terms/v1.0/FREZ">
-        <skos:prefLabel xml:lang="de">Fragliche Entzifferung - müsste eigentlich: Fragliches
-            Ergebnis einer Entzifferung heißen</skos:prefLabel>
+        <skos:prefLabel xml:lang="de">Fragliche Entzifferung</skos:prefLabel>
         <skos:note xml:lang="de">Resultat eines Entzifferungsvorganges, das nicht eindeutig ist.
             Uneindeutiger Befund nach Entzifferungsvorgang</skos:note>
+        <skos:editorialNote>müsste eigentlich: Fragliches
+            Ergebnis einer Entzifferung heißen</skos:editorialNote>
         <skos:inScheme rdf:resource="http://vocabs.acdh.oeaw.ac.at/schnitzler-werke-terms/v1.0/"/>
     </skos:Concept>
 
@@ -273,6 +308,7 @@
     <skos:Concept rdf:about="http://vocabs.acdh.oeaw.ac.at/schnitzler-werke-terms/v1.0/TEXG">
         <skos:prefLabel xml:lang="de">Textgenese</skos:prefLabel>
         <skos:note xml:lang="de">Entstehung des Textes ab dem ersten Entwurf</skos:note>
+        <skos:closeMatch rdf:resource="http://vocabs.acdh.oeaw.ac.at/tgg/v1.0/K304"/>
         <skos:inScheme rdf:resource="http://vocabs.acdh.oeaw.ac.at/schnitzler-werke-terms/v1.0/"/>
     </skos:Concept>
 
@@ -282,6 +318,7 @@
         <skos:prefLabel xml:lang="de">Skizze</skos:prefLabel>
         <skos:note xml:lang="de">frühes Textstadium, keine durchgehende Handlung, aber Grundgerüst
             dafür - versuchsweise - kann mehrere Skizzen geben</skos:note>
+        <skos:closeMatch rdf:resource="http://vocabs.acdh.oeaw.ac.at/tgg/v1.0/K269"/>
         <skos:inScheme rdf:resource="http://vocabs.acdh.oeaw.ac.at/schnitzler-werke-terms/v1.0/"/>
     </skos:Concept>
 
@@ -297,7 +334,8 @@
     <!-- Fassung -->
     <skos:Concept rdf:about="http://vocabs.acdh.oeaw.ac.at/schnitzler-werke-terms/v1.0/FASS">
         <skos:prefLabel xml:lang="de">Fassung</skos:prefLabel>
-        <skos:note xml:lang="de">sh. Def.</skos:note>
+        <skos:note xml:lang="de">Vollendete oder nicht vollendete Ausführung eines (Kunst-)Werks, die von einer anderen Ausführung abweicht.</skos:note>
+        <dct:source>Bodo Plachta: Editionswissenschaft.</dct:source>
         <skos:inScheme rdf:resource="http://vocabs.acdh.oeaw.ac.at/schnitzler-werke-terms/v1.0/"/>
     </skos:Concept>
 
@@ -316,6 +354,7 @@
         <skos:prefLabel xml:lang="de">Niederschrift</skos:prefLabel>
         <skos:note xml:lang="de">einerseits Vorgang des Schreibens, andererseits synonym für H1 / H2
             usw. verwendet</skos:note>
+        <skos:editorialNote>Wenn zwei Konzepte, dann aufsplitten!</skos:editorialNote>
         <skos:inScheme rdf:resource="http://vocabs.acdh.oeaw.ac.at/schnitzler-werke-terms/v1.0/"/>
     </skos:Concept>
 
@@ -342,6 +381,7 @@
     <skos:Concept rdf:about="http://vocabs.acdh.oeaw.ac.at/schnitzler-werke-terms/v1.0/NUMM">
         <skos:prefLabel xml:lang="de">Nummerierung</skos:prefLabel>
         <skos:note xml:lang="de">Vergabe von Nummern</skos:note>
+        <skos:related rdf:resource="http://vocabs.acdh.oeaw.ac.at/schnitzler-werke-terms/v1.0/ABNU"/>
         <skos:inScheme rdf:resource="http://vocabs.acdh.oeaw.ac.at/schnitzler-werke-terms/v1.0/"/>
     </skos:Concept>
 
@@ -350,6 +390,8 @@
     <skos:Concept rdf:about="http://vocabs.acdh.oeaw.ac.at/schnitzler-werke-terms/v1.0/ABST">
         <skos:prefLabel xml:lang="de">Abschnitt</skos:prefLabel>
         <skos:note xml:lang="de">in Bl: mit einer Zahl markierte Texteinheiten</skos:note>
+        <skos:related rdf:resource="http://vocabs.acdh.oeaw.ac.at/schnitzler-werke-terms/v1.0/ABNU"/>
+        <skos:closeMatch rdf:resource="http://vocabs.acdh.oeaw.ac.at/tgg/v1.0/K264"/>
         <skos:inScheme rdf:resource="http://vocabs.acdh.oeaw.ac.at/schnitzler-werke-terms/v1.0/"/>
     </skos:Concept>
 
@@ -394,6 +436,7 @@
         <skos:prefLabel xml:lang="de">Entwurf</skos:prefLabel>
         <skos:note xml:lang="de">bezeichnet bei AS den ersten "Stoffeinfall" E;
             Grundgerüst</skos:note>
+        <skos:closeMatch rdf:resource="http://vocabs.acdh.oeaw.ac.at/tgg/v1.0/K058"/>
         <skos:inScheme rdf:resource="http://vocabs.acdh.oeaw.ac.at/schnitzler-werke-terms/v1.0/"/>
     </skos:Concept>
 
@@ -465,6 +508,7 @@
         <skos:altLabel>Handschrift</skos:altLabel>
         <skos:altLabel>Texthandschrift</skos:altLabel>
         <skos:note xml:lang="de">Synonym zur Handschrift (zweite Bedeutung)</skos:note>
+        <skos:closeMatch rdf:resource="http://vocabs.acdh.oeaw.ac.at/tgg/v1.0/K097"/>
         <skos:inScheme rdf:resource="http://vocabs.acdh.oeaw.ac.at/schnitzler-werke-terms/v1.0/"/>
     </skos:Concept>
 
@@ -508,6 +552,7 @@
         <skos:prefLabel xml:lang="de">Schriftduktus</skos:prefLabel>
         <skos:note xml:lang="de">charakteristische Linienführung einer Schrift;
             Schreibstil</skos:note>
+        <skos:closeMatch rdf:resource="http://vocabs.acdh.oeaw.ac.at/tgg/v1.0/K052"/>
         <skos:inScheme rdf:resource="http://vocabs.acdh.oeaw.ac.at/schnitzler-werke-terms/v1.0/"/>
     </skos:Concept>
 
@@ -532,6 +577,7 @@
     <skos:Concept rdf:about="http://vocabs.acdh.oeaw.ac.at/schnitzler-werke-terms/v1.0/BLEI">
         <skos:prefLabel xml:lang="de">Bleistift</skos:prefLabel>
         <skos:note xml:lang="de">bevorzugtes Schreibgerät von AS, oft mit weicher Kontur</skos:note>
+        <skos:closeMatch rdf:resource="http://vocabs.acdh.oeaw.ac.at/tgg/v1.0/K242"/>
         <skos:inScheme rdf:resource="http://vocabs.acdh.oeaw.ac.at/schnitzler-werke-terms/v1.0/"/>
     </skos:Concept>
 
@@ -549,6 +595,7 @@
         <skos:prefLabel xml:lang="de">Eintragung</skos:prefLabel>
         <skos:note xml:lang="de">betrifft bei AS zumeist Tagebucheintragungen; fremde Hand: z.B.
             Signatur</skos:note>
+        <skos:editorialNote>uneindeuting, gegebenfalls aufsplitten</skos:editorialNote>
         <skos:inScheme rdf:resource="http://vocabs.acdh.oeaw.ac.at/schnitzler-werke-terms/v1.0/"/>
     </skos:Concept>
 
@@ -680,10 +727,12 @@
     </skos:Concept>
 
 
-    <!-- Veränderung -->
-    <skos:Concept rdf:about="http://vocabs.acdh.oeaw.ac.at/schnitzler-werke-terms/v1.0/VERA">
-        <skos:prefLabel xml:lang="de">Veränderung</skos:prefLabel>
+    <!-- Modifikation -->
+    <skos:Concept rdf:about="http://vocabs.acdh.oeaw.ac.at/schnitzler-werke-terms/v1.0/MODI">
+        <skos:prefLabel xml:lang="de">Modifikation</skos:prefLabel>
+        <skos:altLabel xml:lang="de">Vorgang, der zu einer Veränderung des Textes führt.</skos:altLabel>
         <skos:note xml:lang="de">Modifikation</skos:note>
+        <skos:editorialNote>Hier ließen sich viele Konzepte drunter fassen</skos:editorialNote>
         <skos:inScheme rdf:resource="http://vocabs.acdh.oeaw.ac.at/schnitzler-werke-terms/v1.0/"/>
     </skos:Concept>
 
@@ -699,6 +748,7 @@
     <!-- Schreibprozess -->
     <skos:Concept rdf:about="http://vocabs.acdh.oeaw.ac.at/schnitzler-werke-terms/v1.0/SCHP">
         <skos:prefLabel xml:lang="de">Schreibprozess</skos:prefLabel>
+        <skos:closeMatch rdf:resource="http://vocabs.acdh.oeaw.ac.at/tgg/v1.0/K202"/>
         <skos:inScheme rdf:resource="http://vocabs.acdh.oeaw.ac.at/schnitzler-werke-terms/v1.0/"/>
     </skos:Concept>
 
@@ -750,6 +800,7 @@
     <skos:Concept rdf:about="http://vocabs.acdh.oeaw.ac.at/schnitzler-werke-terms/v1.0/BLAT">
         <skos:prefLabel xml:lang="de">Blatt</skos:prefLabel>
         <skos:note xml:lang="de">Schriftträger mit zwei Seiten</skos:note>
+        <skos:closeMatch rdf:resource="http://vocabs.acdh.oeaw.ac.at/tgg/v1.0/K008"/>
         <skos:inScheme rdf:resource="http://vocabs.acdh.oeaw.ac.at/schnitzler-werke-terms/v1.0/"/>
     </skos:Concept>
 
@@ -768,6 +819,7 @@
         <skos:prefLabel xml:lang="de">Blattrand</skos:prefLabel>
         <skos:note xml:lang="de">Raum am Rande des Blattes - oft unbeschrieben oder mit Ergänzungen
             versehen - manchmal auch metanarrative Hinweise</skos:note>
+        <skos:closeMatch rdf:resource="http://vocabs.acdh.oeaw.ac.at/tgg/v1.0/K187"/>
         <skos:inScheme rdf:resource="http://vocabs.acdh.oeaw.ac.at/schnitzler-werke-terms/v1.0/"/>
     </skos:Concept>
 
@@ -819,6 +871,7 @@
     <skos:Concept rdf:about="http://vocabs.acdh.oeaw.ac.at/schnitzler-werke-terms/v1.0/PAPI">
         <skos:prefLabel xml:lang="de">Papier</skos:prefLabel>
         <skos:note xml:lang="de">von AS ausschließlich verwendeter Schriftträger</skos:note>
+        <skos:closeMatch rdf:resource="http://vocabs.acdh.oeaw.ac.at/tgg/v1.0/K161"/>
         <skos:inScheme rdf:resource="http://vocabs.acdh.oeaw.ac.at/schnitzler-werke-terms/v1.0/"/>
     </skos:Concept>
 
@@ -871,6 +924,7 @@
     <skos:Concept rdf:about="http://vocabs.acdh.oeaw.ac.at/schnitzler-werke-terms/v1.0/VOSE">
         <skos:prefLabel xml:lang="de">Vorderseite</skos:prefLabel>
         <skos:note xml:lang="de">recto</skos:note>
+        <skos:closeMatch rdf:resource="http://vocabs.acdh.oeaw.ac.at/tgg/v1.0/K010"/>
         <skos:inScheme rdf:resource="http://vocabs.acdh.oeaw.ac.at/schnitzler-werke-terms/v1.0/"/>
     </skos:Concept>
 
@@ -879,6 +933,7 @@
     <skos:Concept rdf:about="http://vocabs.acdh.oeaw.ac.at/schnitzler-werke-terms/v1.0/RUSE">
         <skos:prefLabel xml:lang="de">Rückseite</skos:prefLabel>
         <skos:note xml:lang="de">verso</skos:note>
+        <skos:closeMatch rdf:resource="http://vocabs.acdh.oeaw.ac.at/tgg/v1.0/K011"/>
         <skos:inScheme rdf:resource="http://vocabs.acdh.oeaw.ac.at/schnitzler-werke-terms/v1.0/"/>
     </skos:Concept>
 
@@ -919,7 +974,9 @@
     <!-- Freie Variante -->
     <skos:Concept rdf:about="http://vocabs.acdh.oeaw.ac.at/schnitzler-werke-terms/v1.0/FREV">
         <skos:prefLabel xml:lang="de">Freie Variante</skos:prefLabel>
-        <skos:note xml:lang="de">von CG, sh. Def</skos:note>
+        <skos:note xml:lang="de">Umformulierung, die nicht von grammatikalischen Regeln abhängt.</skos:note>
+        <skos:editorialNote xml:lang="de">entspricht der Definition der CG.</skos:editorialNote>
+        <skos:closeMatch rdf:resource="http://vocabs.acdh.oeaw.ac.at/tgg/v1.0/K082"/>
         <skos:inScheme rdf:resource="http://vocabs.acdh.oeaw.ac.at/schnitzler-werke-terms/v1.0/"/>
     </skos:Concept>
 
@@ -927,10 +984,59 @@
     <!-- Gebundene Variante -->
     <skos:Concept rdf:about="http://vocabs.acdh.oeaw.ac.at/schnitzler-werke-terms/v1.0/GEBV">
         <skos:prefLabel xml:lang="de">Gebundene Variante</skos:prefLabel>
-        <skos:note xml:lang="de">von CG, sh. Def</skos:note>
+        <skos:note xml:lang="de">Umformulierung, die an grammatikalische Gesetzmäßigkeiten der Sprache gebunden ist (Korrektur) oder das Ergebnis einer freien Variante auf den Rest des Satzes überträgt.</skos:note>
+        <skos:editorialNote>entspricht der Definition der CG</skos:editorialNote>
+        <skos:closeMatch rdf:resource="http://vocabs.acdh.oeaw.ac.at/tgg/v1.0/K085"/>
+        <skos:inScheme rdf:resource="http://vocabs.acdh.oeaw.ac.at/schnitzler-werke-terms/v1.0/"/>
+    </skos:Concept>
+
+    <!-- Textstufe -->
+    <skos:Concept rdf:about="http://vocabs.acdh.oeaw.ac.at/schnitzler-werke-terms/v1.0/TSTF">
+        <skos:prefLabel xml:lang="de">Textstufe</skos:prefLabel>
+        <skos:note xml:lang="de">editorische Einheit, die vom Editor erkannte (Zwischen-)Stationen im Textgestaltungsprozess angibt.</skos:note>
+        <dct:source>Def. angelehnt an Sauermann, zu Trakl-Ausgabe</dct:source>
+        <skos:inScheme rdf:resource="http://vocabs.acdh.oeaw.ac.at/schnitzler-werke-terms/v1.0/"/>
+    </skos:Concept>
+    
+    <!-- Gräuung -->
+    <skos:Concept rdf:about="http://vocabs.acdh.oeaw.ac.at/schnitzler-werke-terms/v1.0/GRAU">
+        <skos:prefLabel xml:lang="de">Gräuung</skos:prefLabel>
+        <skos:note xml:lang="de">Darstellung von aus indistinkten Graphen erschlossenen Zeichen oder Zeichenfolgen in der diplomatischen Transkription der HKA.</skos:note>
+        <skos:related rdf:resource="http://vocabs.acdh.oeaw.ac.at/schnitzler-werke-terms/v1.0/VSCH"/>
+        <skos:inScheme rdf:resource="http://vocabs.acdh.oeaw.ac.at/schnitzler-werke-terms/v1.0/"/>
+    </skos:Concept>
+    
+    <!-- Verschleifung -->
+    <skos:Concept rdf:about="http://vocabs.acdh.oeaw.ac.at/schnitzler-werke-terms/v1.0/VSCH">
+        <skos:prefLabel xml:lang="de">Verschleifung</skos:prefLabel>
+        <skos:note xml:lang="de">Besonderheit von Schnitzlers Schriftduktus, die sich dadurch auszeichnet, dass Graphen, vor allem am Wortende zu einer Einheit zusammengezogen werden. Wird in der diplomatischen Umschrift in grauer Schriftfarbe wiedergegeben (Gräuung).</skos:note>
+        <skos:related rdf:resource="http://vocabs.acdh.oeaw.ac.at/schnitzler-werke-terms/v1.0/GRAU"/>
         <skos:inScheme rdf:resource="http://vocabs.acdh.oeaw.ac.at/schnitzler-werke-terms/v1.0/"/>
     </skos:Concept>
 
 
+    <!-- Abschnittsnummerierung -->
+    <skos:Concept rdf:about="http://vocabs.acdh.oeaw.ac.at/schnitzler-werke-terms/v1.0/ABNU">
+        <skos:prefLabel xml:lang="de">Abschnittsnummerierung</skos:prefLabel>
+        <skos:note xml:lang="de">Zuweisung von Abschnittsnummern. → Abschnitt, Nummerierung</skos:note>
+        <skos:related rdf:resource="http://vocabs.acdh.oeaw.ac.at/schnitzler-werke-terms/v1.0/ABST"/>
+        <skos:related rdf:resource="http://vocabs.acdh.oeaw.ac.at/schnitzler-werke-terms/v1.0/NUMM"/>
+        <skos:inScheme rdf:resource="http://vocabs.acdh.oeaw.ac.at/schnitzler-werke-terms/v1.0/"/>
+    </skos:Concept>
+    
+    <!-- Rücknahme einer Modifikation -->
+    <skos:Concept rdf:about="http://vocabs.acdh.oeaw.ac.at/schnitzler-werke-terms/v1.0/RUCK">
+        <skos:prefLabel xml:lang="de">Rücknahme einer Modifikation</skos:prefLabel>
+        <skos:note xml:lang="de">Rücknahme einer Modifikation, z.B. einer Streichung (durch metanarrative Hinweise oder Unterpunktierung)</skos:note>
+        <skos:inScheme rdf:resource="http://vocabs.acdh.oeaw.ac.at/schnitzler-werke-terms/v1.0/"/>
+    </skos:Concept>
+    
+    <!-- Ringen um Formulierungen -->
+    <skos:Concept rdf:about="http://vocabs.acdh.oeaw.ac.at/schnitzler-werke-terms/v1.0/RING">
+        <skos:prefLabel xml:lang="de">Ringen um Formulierungen</skos:prefLabel>
+        <skos:note xml:lang="de">der Versuch, immer wieder Sätze zu formulieren, die dann gestrichen und neu formuliert werden</skos:note>
+        <skos:inScheme rdf:resource="http://vocabs.acdh.oeaw.ac.at/schnitzler-werke-terms/v1.0/"/>
+    </skos:Concept>
+    
 
 </rdf:RDF>
